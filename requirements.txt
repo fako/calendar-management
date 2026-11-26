@@ -1,9 +1,9 @@
-invoke==2.2.1
+invoke==3.0.3
 google-api-python-client==2.154.0
 google-auth-oauthlib==1.2.1
 ipython==8.10.0
 jinja2==3.1.6
-pandas==2.2.2
+pandas==3.1.1
 requests==2.32.5
 beautifulsoup4==4.9.1
 ipdb==0.13.3
